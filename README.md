@@ -44,8 +44,8 @@
 <!-- PROJECTS:START -->
 | Репозиторий | Язык | Последний push |
 | :-- | :-- | :-- |
+| [BCore](https://github.com/HVHBIGNAME/BCore) | Rust | 2026-12-14 |
 | [iostg](https://github.com/HVHBIGNAME/iostg) | Swift | 2026-11-09 |
-| [BCore](https://github.com/HVHBIGNAME/BCore) | Rust | 2026-10-31 |
 | [server-cleaner](https://github.com/HVHBIGNAME/server-cleaner) | Python | 2026-10-31 |
 | [anti-monitoring](https://github.com/HVHBIGNAME/anti-monitoring) | Python | 2026-10-31 |
 | [OpenCodePocket](https://github.com/HVHBIGNAME/OpenCodePocket) | TypeScript | 2026-10-18 |
