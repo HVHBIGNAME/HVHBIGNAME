@@ -44,7 +44,7 @@
 <!-- PROJECTS:START -->
 | Репозиторий | Язык | Последний push |
 | :-- | :-- | :-- |
-| [BCore](https://github.com/HVHBIGNAME/BCore) | Rust | 2026-12-23 |
+| [BCore](https://github.com/HVHBIGNAME/BCore) | Rust | 2026-12-24 |
 | [BuildCraftFabric](https://github.com/HVHBIGNAME/BuildCraftFabric) | Java | 2026-12-23 |
 | [iostg](https://github.com/HVHBIGNAME/iostg) | Swift | 2026-11-09 |
 | [server-cleaner](https://github.com/HVHBIGNAME/server-cleaner) | Python | 2026-10-31 |
